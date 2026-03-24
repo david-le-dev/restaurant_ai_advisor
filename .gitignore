@@ -1,0 +1,28 @@
+# ========================
+# BACKEND
+# ========================
+Backend/.env
+Backend/__pycache__/
+Backend/**/__pycache__/
+Backend/**/*.pyc
+Backend/**/*.pyo
+Backend/venv/
+Backend/env/
+Backend/.venv/
+
+# ========================
+# FRONTEND
+# ========================
+Frontend/node_modules/
+Frontend/.next/
+Frontend/.env
+Frontend/.env.local
+Frontend/out/
+Frontend/build/
+
+# ========================
+# SYSTEM
+# ========================
+.DS_Store
+Thumbs.db
+*.log

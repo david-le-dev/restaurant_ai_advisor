@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --border: #e2e8f0;
+  --danger: #dc2626;
+}
+
+body {
+  background: radial-gradient(circle at top right, #d1fae5 0%, var(--bg) 40%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-4 py-8;
+}
+
+.card {
+  @apply rounded-xl border p-5 shadow-sm;
+  border-color: var(--border);
+  background: var(--card);
+}
+
+.btn-primary {
+  @apply rounded-md px-4 py-2 text-sm font-semibold text-white transition;
+  background-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+  @apply rounded-md border px-4 py-2 text-sm font-semibold transition;
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  @apply bg-slate-50;
+}
+
+.btn-danger {
+  @apply rounded-md px-4 py-2 text-sm font-semibold text-white transition;
+  background-color: var(--danger);
+}
+
+.btn-danger:hover {
+  @apply opacity-90;
+}
+
+.input {
+  @apply w-full rounded-md border px-3 py-2 text-sm outline-none focus:ring-2;
+  border-color: var(--border);
+}
+
+.input:focus {
+  --tw-ring-color: #14b8a6;
+}
